@@ -1,0 +1,4 @@
+Record_ID,Date,Staff_Name,Organization,Location,Equipment,Status,Notes
+REC-501,2026-03-01,Ananya Deshmukh,Vertex Microelectronics Pvt Ltd,Warehouse Bay 2,GPU Workstation,Discrepancy,Primary vendor #V-104 billed 8 units
+REC-502,2026-03-02,Priya Menon,Vertex Micro-Electronics Ltd,Finance Wing,GPU Workstation,Duplicate Vendor,Duplicate vendor #V-209 on Invoice INV-9910
+REC-503,2026-02-28,Karanveer Singh,Eastern Campus Logistics,Warehouse Bay 2,Network Switch,Conflict,Delivery Manifest DEL-2044 lists 12 units vs 8 received

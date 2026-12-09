@@ -1,0 +1,211 @@
+- generic [ref=f4e3]:
+  - complementary [ref=f4e4]:
+    - generic [ref=f4e5]:
+      - generic [ref=f4e6]: "N"
+      - text: NETRA
+      - generic [ref=f4e7]: Network & Entity Tracking
+    - generic [ref=f4e8]: Workspace
+    - link "01 Dashboard" [ref=f4e9] [cursor=pointer]:
+      - /url: /dashboard
+    - link "02 Cases" [ref=f4e15] [cursor=pointer]:
+      - /url: /cases
+    - link "03 Entities" [ref=f4e20] [cursor=pointer]:
+      - /url: /entities
+    - link "04 Graph Explorer" [ref=f4e24] [cursor=pointer]:
+      - /url: /graph
+    - link "05 Evidence" [ref=f4e32] [cursor=pointer]:
+      - /url: /evidence
+    - generic [ref=f4e36]: Intelligence
+    - link "06 Investigation Copilot" [ref=f4e37] [cursor=pointer]:
+      - /url: /copilot
+    - link "07 Audit Logs" [ref=f4e41] [cursor=pointer]:
+      - /url: /audit
+    - link "08 Settings" [ref=f4e46] [cursor=pointer]:
+      - /url: /settings
+    - generic [ref=f4e50]: ⚠ Synthetic investigation data
+    - button "Sign out" [ref=f4e52] [cursor=pointer]
+  - generic [ref=f4e56]:
+    - generic [ref=f4e57]:
+      - button "Open navigation" [ref=f4e58] [cursor=pointer]
+      - generic [ref=f4e62]: Dashboard
+    - generic [ref=f4e66]:
+      - generic [ref=f4e67]:
+        - generic [ref=f4e68]:
+          - generic [ref=f4e69]: NETRA / INVESTIGATOR DASHBOARD
+          - heading [level=1] [ref=f4e70]:
+            - text: Network
+            - emphasis [ref=f4e71]: intelligence.
+          - paragraph [ref=f4e72]: Turn fragmented case records into connected network intelligence.
+        - generic [ref=f4e73]:
+          - generic [ref=f4e74]: ACTIVE CASE
+          - strong [ref=f4e75]: CASE 001
+          - generic [ref=f4e76]: SYNTHETIC HARBOR SYNDICATE
+          - generic [ref=f4e77]: All records are synthetic. Analytical indicators are not accusations.
+      - generic [ref=f4e78]:
+        - generic [ref=f4e79]:
+          - generic:
+            - generic [ref=f4e80]:
+              - generic [ref=f4e81]: 01 / NETWORK SNAPSHOT
+              - heading "See the relationship field." [level=2] [ref=f4e82]
+            - generic [ref=f4e83]: 34 ENTITIES · 48 LINKS
+          - generic [ref=f4e84]:
+            - generic [ref=f4e85]:
+              - generic [ref=f4e86]: person
+              - generic [ref=f4e88]: organization
+              - generic [ref=f4e90]: location
+              - generic [ref=f4e92]: event
+              - generic [ref=f4e94]: transaction
+              - generic [ref=f4e96]: case
+            - generic [ref=f4e98]: NETWORKLIVE
+        - complementary [ref=f4e99]:
+          - generic [ref=f4e100]:
+            - generic [ref=f4e101]: 02 / KEY DISCOVERIES
+            - generic [ref=f4e102]: "03"
+          - generic [ref=f4e103]:
+            - generic [ref=f4e104]: 01 / BRIDGE ENTITY
+            - strong [ref=f4e105]: Harbor Imports Pvt Ltd
+            - paragraph [ref=f4e106]: Highest betweenness in the recorded network. This indicates a position on many shortest paths.
+            - generic [ref=f4e107]: B = 0.5002
+          - generic [ref=f4e108]:
+            - generic [ref=f4e109]: 02 / CROSS-CLUSTER LINK
+            - strong [ref=f4e110]: Coordination path detected
+            - paragraph [ref=f4e111]: Use Find Connection to inspect the exact recorded route between entities.
+          - generic [ref=f4e112]:
+            - generic [ref=f4e113]: 03 / EVIDENCE CLUSTER
+            - strong [ref=f4e114]: 11 source records
+            - paragraph [ref=f4e115]: Every record can be inspected and checked against its SHA-256 hash.
+      - generic [ref=f4e116]:
+        - generic [ref=f4e117]:
+          - generic [ref=f4e118]: 03 / DISCOVERY ENGINE
+          - heading [level=2] [ref=f4e119]:
+            - text: Find
+            - emphasis [ref=f4e120]: the connection.
+          - paragraph [ref=f4e121]: Trace a shortest path from one known entity to another.
+        - generic [ref=f4e122]:
+          - generic [ref=f4e123]:
+            - text: FROM
+            - combobox "FROM" [ref=f4e124]:
+              - option "Arjun Malhotra" [selected]
+              - option "Vikram Shah"
+              - option "Neha Kapoor"
+              - option "Sameer Qureshi"
+              - option "Leela D'Souza"
+              - option "Harbor Imports Pvt Ltd"
+              - option "Western Shell Trading LLP"
+              - option "Gateway Customs Brokers"
+              - option "JNPT Port"
+              - option "Andheri East warehouse"
+              - option "Bandra residence"
+              - option "Container discharge 19 Mar 2025"
+              - option "SWIFT payment HARBOR-7741"
+              - option "CASE-HARBOR-2025"
+              - option "Kavita Sen"
+              - option "Rohan Gupta"
+              - option "Amit Bansal"
+              - option "Meera Iyer"
+              - option "Dev Prakash"
+              - option "Inland Freight Co"
+              - option "NCR Dispatch Hub"
+              - option "Yamuna Warehousing"
+              - option "Okhla ICD"
+              - option "Ghaziabad yard"
+              - option "Connaught Place office"
+              - option "Night convoy 02 Apr 2025"
+              - option "Settlement NCR-2209"
+              - option "CASE-INLAND-2025"
+              - option "Priya Nair"
+              - option "Horizon Trade Services"
+              - option "Bhopal transit godown"
+              - option "Coordination call 28 Mar 2025"
+              - option "Consulting invoice HZN-118"
+              - option "CASE-BRIDGE-2025"
+          - generic [ref=f4e125]: →
+          - generic [ref=f4e126]:
+            - text: TO
+            - combobox "TO" [ref=f4e127]:
+              - option "Arjun Malhotra"
+              - option "Vikram Shah"
+              - option "Neha Kapoor"
+              - option "Sameer Qureshi"
+              - option "Leela D'Souza"
+              - option "Harbor Imports Pvt Ltd"
+              - option "Western Shell Trading LLP"
+              - option "Gateway Customs Brokers"
+              - option "JNPT Port"
+              - option "Andheri East warehouse"
+              - option "Bandra residence"
+              - option "Container discharge 19 Mar 2025"
+              - option "SWIFT payment HARBOR-7741"
+              - option "CASE-HARBOR-2025"
+              - option "Kavita Sen" [selected]
+              - option "Rohan Gupta"
+              - option "Amit Bansal"
+              - option "Meera Iyer"
+              - option "Dev Prakash"
+              - option "Inland Freight Co"
+              - option "NCR Dispatch Hub"
+              - option "Yamuna Warehousing"
+              - option "Okhla ICD"
+              - option "Ghaziabad yard"
+              - option "Connaught Place office"
+              - option "Night convoy 02 Apr 2025"
+              - option "Settlement NCR-2209"
+              - option "CASE-INLAND-2025"
+              - option "Priya Nair"
+              - option "Horizon Trade Services"
+              - option "Bhopal transit godown"
+              - option "Coordination call 28 Mar 2025"
+              - option "Consulting invoice HZN-118"
+              - option "CASE-BRIDGE-2025"
+          - button "FIND PATH" [ref=f4e128] [cursor=pointer]
+      - generic [ref=f4e155]:
+        - generic [ref=f4e156]:
+          - generic [ref=f4e157]: CONNECTION FOUND
+          - heading [level=2] [ref=f4e158]:
+            - text: 2 RELATIONSHIPS
+            - emphasis [ref=f4e159]: 5 SUPPORTING RECORDS
+        - generic [ref=f4e160]:
+          - generic [ref=f4e161]:
+            - text: Arjun Malhotra
+            - generic [ref=f4e162]: ↓
+          - generic [ref=f4e163]:
+            - text: Coordination call 28 Mar 2025
+            - generic [ref=f4e164]: ↓
+          - generic [ref=f4e165]: Kavita Sen
+        - generic [ref=f4e166]:
+          - link "VIEW EVIDENCE" [ref=f4e167] [cursor=pointer]:
+            - /url: /evidence/ev-harbor-kyc
+          - link "ASK COPILOT" [ref=f4e168] [cursor=pointer]:
+            - /url: /copilot?q=How%20is%20Arjun%20Malhotra%20connected%20to%20Kavita%20Sen%3F
+      - generic [ref=f4e129]:
+        - generic [ref=f4e130]:
+          - generic [ref=f4e131]: 04 / RECENT EVIDENCE
+          - heading [level=2] [ref=f4e132]:
+            - text: Evidence
+            - emphasis [ref=f4e133]: matters.
+        - generic [ref=f4e134]:
+          - link "✓ VERIFIED KYC extract — Arjun Malhotra SYN-KYC-001 · 2025-03-02" [ref=f4e143] [cursor=pointer]:
+            - /url: /evidence/ev-harbor-kyc
+            - generic [ref=f4e144]: ✓ VERIFIED
+            - strong [ref=f4e145]: KYC extract — Arjun Malhotra
+            - generic [ref=f4e146]: SYN-KYC-001 · 2025-03-02
+          - link "✓ VERIFIED HR note — Kavita Sen SYN-HR-088 · 2025-03-12" [ref=f4e147] [cursor=pointer]:
+            - /url: /evidence/ev-inland-hr
+            - generic [ref=f4e148]: ✓ VERIFIED
+            - strong [ref=f4e149]: HR note — Kavita Sen
+            - generic [ref=f4e150]: SYN-HR-088 · 2025-03-12
+          - link "✓ VERIFIED Horizon job sheet — Inland SYN-HZN-INLAND · 2025-03-28" [ref=f4e169] [cursor=pointer]:
+            - /url: /evidence/ev-horizon-inland
+            - generic [ref=f4e170]: ✓ VERIFIED
+            - strong [ref=f4e171]: Horizon job sheet — Inland
+            - generic [ref=f4e172]: SYN-HZN-INLAND · 2025-03-28
+          - link "✓ VERIFIED Call notes 28 Mar 2025 SYN-CALL-0328 · 2025-03-28" [ref=f4e173] [cursor=pointer]:
+            - /url: /evidence/ev-call-notes
+            - generic [ref=f4e174]: ✓ VERIFIED
+            - strong [ref=f4e175]: Call notes 28 Mar 2025
+            - generic [ref=f4e176]: SYN-CALL-0328 · 2025-03-28
+          - link "✓ VERIFIED Dispatch log 02 Apr 2025 SYN-DSP-0402 · 2025-04-02" [ref=f4e177] [cursor=pointer]:
+            - /url: /evidence/ev-convoy-log
+            - generic [ref=f4e178]: ✓ VERIFIED
+            - strong [ref=f4e179]: Dispatch log 02 Apr 2025
+            - generic [ref=f4e180]: SYN-DSP-0402 · 2025-04-02

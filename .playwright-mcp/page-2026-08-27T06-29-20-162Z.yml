@@ -1,0 +1,190 @@
+- generic [ref=e35]:
+  - complementary [ref=e36]:
+    - generic [ref=e37]:
+      - generic [ref=e38]: "N"
+      - text: NETRA
+      - generic [ref=e39]: Network & Entity Tracking
+    - generic [ref=e40]: Workspace
+    - link "Dashboard" [ref=e41] [cursor=pointer]:
+      - /url: /dashboard
+    - link "Cases" [ref=e47] [cursor=pointer]:
+      - /url: /cases
+    - link "Entities" [ref=e52] [cursor=pointer]:
+      - /url: /entities
+    - link "Graph Explorer" [ref=e56] [cursor=pointer]:
+      - /url: /graph
+    - link "Evidence" [ref=e64] [cursor=pointer]:
+      - /url: /evidence
+    - generic [ref=e68]: Intelligence
+    - link "Investigation Copilot" [ref=e69] [cursor=pointer]:
+      - /url: /copilot
+    - link "Audit Logs" [ref=e73] [cursor=pointer]:
+      - /url: /audit
+    - link "Settings" [ref=e78] [cursor=pointer]:
+      - /url: /settings
+    - generic [ref=e82]: ⚠ Synthetic investigation data
+    - button "Sign out" [ref=e84] [cursor=pointer]
+  - generic [ref=e88]:
+    - generic [ref=e89]:
+      - generic [ref=e90]: Graph Explorer
+      - generic [ref=e93]: Investigator workspace · SIH 2026
+    - generic [ref=e429]:
+      - generic [ref=e430]:
+        - generic [ref=e431]:
+          - heading "Graph Explorer" [level=1] [ref=e432]
+          - paragraph [ref=e433]: Interactive relationship graph powered by NetworkX analytics. Shortest path discovery and community detection run on recorded facts.
+        - generic [ref=e434]:
+          - generic [ref=e435]: 34 nodes
+          - generic [ref=e436]: 48 edges
+          - generic [ref=e437]: SYNTHETIC INVESTIGATION DATA
+      - generic [ref=e438]:
+        - textbox "Search entity…" [ref=e439]
+        - button "Locate" [ref=e440] [cursor=pointer]
+        - combobox [ref=e441]:
+          - option "All entity types" [selected]
+          - option "person"
+          - option "organization"
+          - option "location"
+          - option "event"
+          - option "transaction"
+          - option "case"
+        - combobox [ref=e442]:
+          - option "All relationship types" [selected]
+          - option "ADVISES"
+          - option "ASSOCIATED_WITH"
+          - option "ATTENDED_BY"
+          - option "BILLED_TO"
+          - option "CHAIRED_BY"
+          - option "CLEARS_FOR"
+          - option "CONCERNS"
+          - option "CONTRACTS"
+          - option "COORDINATED_BY"
+          - option "COORDINATES_WITH"
+          - option "DEPARTED_FROM"
+          - option "DIRECTS"
+          - option "DISPATCHES_FROM"
+          - option "INVOLVES"
+          - option "ISSUED_BY"
+          - option "LOCATED_AT"
+          - option "MANAGES"
+          - option "NEAR"
+          - option "OCCURRED_AT"
+          - option "OPERATES_AT"
+          - option "ORIGINATES_FROM"
+          - option "PAYS"
+          - option "REGISTERED_AT"
+          - option "RESIDES_AT"
+          - option "SHIPS_THROUGH"
+          - option "STORES_WITH"
+          - option "SUPERVISES"
+          - option "USES_SITE"
+          - option "WORKS_AT"
+        - generic [ref=e443] [cursor=pointer]:
+          - checkbox "Color by detected community" [ref=e444]
+          - text: Color by detected community
+      - generic [ref=e445]:
+        - generic [ref=e446]: "Legend:"
+        - generic [ref=e447]: person
+        - generic [ref=e449]: organization
+        - generic [ref=e451]: location
+        - generic [ref=e453]: event
+        - generic [ref=e455]: transaction
+        - generic [ref=e457]: case
+      - generic [ref=e460]:
+        - heading "Path Discovery" [level=2] [ref=e461]
+        - generic [ref=e462]:
+          - generic [ref=e463]:
+            - text: "Source entity:"
+            - combobox [ref=e464]:
+              - option "Arjun Malhotra (person)" [selected]
+              - option "Vikram Shah (person)"
+              - option "Neha Kapoor (person)"
+              - option "Sameer Qureshi (person)"
+              - option "Leela D'Souza (person)"
+              - option "Harbor Imports Pvt Ltd (organization)"
+              - option "Western Shell Trading LLP (organization)"
+              - option "Gateway Customs Brokers (organization)"
+              - option "JNPT Port (location)"
+              - option "Andheri East warehouse (location)"
+              - option "Bandra residence (location)"
+              - option "Container discharge 19 Mar 2025 (event)"
+              - option "SWIFT payment HARBOR-7741 (transaction)"
+              - option "CASE-HARBOR-2025 (case)"
+              - option "Kavita Sen (person)"
+              - option "Rohan Gupta (person)"
+              - option "Amit Bansal (person)"
+              - option "Meera Iyer (person)"
+              - option "Dev Prakash (person)"
+              - option "Inland Freight Co (organization)"
+              - option "NCR Dispatch Hub (organization)"
+              - option "Yamuna Warehousing (organization)"
+              - option "Okhla ICD (location)"
+              - option "Ghaziabad yard (location)"
+              - option "Connaught Place office (location)"
+              - option "Night convoy 02 Apr 2025 (event)"
+              - option "Settlement NCR-2209 (transaction)"
+              - option "CASE-INLAND-2025 (case)"
+              - option "Priya Nair (person)"
+              - option "Horizon Trade Services (organization)"
+              - option "Bhopal transit godown (location)"
+              - option "Coordination call 28 Mar 2025 (event)"
+              - option "Consulting invoice HZN-118 (transaction)"
+              - option "CASE-BRIDGE-2025 (case)"
+          - generic [ref=e465]:
+            - text: "Target entity:"
+            - combobox [ref=e466]:
+              - option "Arjun Malhotra (person)"
+              - option "Vikram Shah (person)"
+              - option "Neha Kapoor (person)"
+              - option "Sameer Qureshi (person)"
+              - option "Leela D'Souza (person)"
+              - option "Harbor Imports Pvt Ltd (organization)"
+              - option "Western Shell Trading LLP (organization)"
+              - option "Gateway Customs Brokers (organization)"
+              - option "JNPT Port (location)"
+              - option "Andheri East warehouse (location)"
+              - option "Bandra residence (location)"
+              - option "Container discharge 19 Mar 2025 (event)"
+              - option "SWIFT payment HARBOR-7741 (transaction)"
+              - option "CASE-HARBOR-2025 (case)"
+              - option "Kavita Sen (person)" [selected]
+              - option "Rohan Gupta (person)"
+              - option "Amit Bansal (person)"
+              - option "Meera Iyer (person)"
+              - option "Dev Prakash (person)"
+              - option "Inland Freight Co (organization)"
+              - option "NCR Dispatch Hub (organization)"
+              - option "Yamuna Warehousing (organization)"
+              - option "Okhla ICD (location)"
+              - option "Ghaziabad yard (location)"
+              - option "Connaught Place office (location)"
+              - option "Night convoy 02 Apr 2025 (event)"
+              - option "Settlement NCR-2209 (transaction)"
+              - option "CASE-INLAND-2025 (case)"
+              - option "Priya Nair (person)"
+              - option "Horizon Trade Services (organization)"
+              - option "Bhopal transit godown (location)"
+              - option "Coordination call 28 Mar 2025 (event)"
+              - option "Consulting invoice HZN-118 (transaction)"
+              - option "CASE-BRIDGE-2025 (case)"
+          - generic [ref=e467]:
+            - button "Find shortest path" [ref=e468] [cursor=pointer]
+            - button "Clear path" [ref=e471] [cursor=pointer]
+        - generic [ref=e472]:
+          - generic [ref=e473]: Path Detected (3 hops)
+          - paragraph [ref=e475]: Arjun Malhotra → Coordination call 28 Mar 2025 → Kavita Sen
+          - link "Ask copilot about this path" [ref=e476] [cursor=pointer]:
+            - /url: /copilot?q=How%20is%20Arjun%20Malhotra%20connected%20to%20Kavita%20Sen%3F
+          - generic [ref=e477]:
+            - generic [ref=e478]: "Supporting Evidence:"
+            - link "📄 KYC extract — Arjun Malhotra" [ref=e480] [cursor=pointer]:
+              - /url: /evidence/ev-harbor-kyc
+            - link "📄 HR note — Kavita Sen" [ref=e482] [cursor=pointer]:
+              - /url: /evidence/ev-inland-hr
+            - link "📄 Dispatch log 02 Apr 2025" [ref=e484] [cursor=pointer]:
+              - /url: /evidence/ev-convoy-log
+            - link "📄 Horizon job sheet — Inland" [ref=e486] [cursor=pointer]:
+              - /url: /evidence/ev-horizon-inland
+            - link "📄 Call notes 28 Mar 2025" [ref=e488] [cursor=pointer]:
+              - /url: /evidence/ev-call-notes
+        - paragraph [ref=e470]: Click any node for intelligence summary. Drag to pan, scroll to zoom.

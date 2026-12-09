@@ -1,0 +1,209 @@
+- generic [ref=f5e3]:
+  - complementary [ref=f5e4]:
+    - generic [ref=f5e5]:
+      - generic [ref=f5e6]: "N"
+      - text: NETRA
+      - generic [ref=f5e7]: Network & Entity Tracking
+    - generic [ref=f5e8]: Workspace
+    - link "01 Dashboard" [ref=f5e9] [cursor=pointer]:
+      - /url: /dashboard
+    - link "02 Cases" [ref=f5e15] [cursor=pointer]:
+      - /url: /cases
+    - link "03 Entities" [ref=f5e20] [cursor=pointer]:
+      - /url: /entities
+    - link "04 Graph Explorer" [ref=f5e24] [cursor=pointer]:
+      - /url: /graph
+    - link "05 Evidence" [ref=f5e32] [cursor=pointer]:
+      - /url: /evidence
+    - generic [ref=f5e36]: Intelligence
+    - link "06 Investigation Copilot" [ref=f5e37] [cursor=pointer]:
+      - /url: /copilot
+    - link "07 Audit Logs" [ref=f5e41] [cursor=pointer]:
+      - /url: /audit
+    - link "08 Settings" [ref=f5e46] [cursor=pointer]:
+      - /url: /settings
+    - generic [ref=f5e50]: ⚠ Synthetic investigation data
+    - button "Sign out" [ref=f5e52] [cursor=pointer]
+  - generic [ref=f5e56]:
+    - generic [ref=f5e57]:
+      - button "Open navigation" [ref=f5e58] [cursor=pointer]
+      - generic [ref=f5e62]: Graph Explorer
+    - generic [ref=f5e66]:
+      - banner [ref=f5e67]:
+        - generic [ref=f5e68]:
+          - generic [ref=f5e69]: 04 / NETRA GRAPH EXPLORER
+          - heading [level=1] [ref=f5e70]:
+            - text: Find
+            - emphasis [ref=f5e71]: the connection.
+        - generic [ref=f5e72]:
+          - generic [ref=f5e73]: CASE 001
+          - generic [ref=f5e74]: 34 NODES / 48 RELATIONSHIPS
+          - generic [ref=f5e75]: SYNTHETIC DATA
+      - generic [ref=f5e76]:
+        - generic [ref=f5e77]:
+          - text: SEARCH NETWORK
+          - textbox "Search entity" [ref=f5e78]:
+            - /placeholder: SEARCH THE NETWORK...
+            - text: Arjun Malhotra
+        - button "LOCATE" [active] [ref=f5e79] [cursor=pointer]
+        - generic [ref=f5e80]:
+          - text: ENTITY TYPE
+          - combobox "ENTITY TYPE" [ref=f5e81]:
+            - option "ALL TYPES" [selected]
+            - option "PERSON"
+            - option "ORGANIZATION"
+            - option "LOCATION"
+            - option "EVENT"
+            - option "TRANSACTION"
+            - option "CASE"
+        - generic [ref=f5e82]:
+          - text: RELATIONSHIP
+          - combobox "RELATIONSHIP" [ref=f5e83]:
+            - option "ALL LINKS" [selected]
+            - option "ADVISES"
+            - option "ASSOCIATED_WITH"
+            - option "ATTENDED_BY"
+            - option "BILLED_TO"
+            - option "CHAIRED_BY"
+            - option "CLEARS_FOR"
+            - option "CONCERNS"
+            - option "CONTRACTS"
+            - option "COORDINATED_BY"
+            - option "COORDINATES_WITH"
+            - option "DEPARTED_FROM"
+            - option "DIRECTS"
+            - option "DISPATCHES_FROM"
+            - option "INVOLVES"
+            - option "ISSUED_BY"
+            - option "LOCATED_AT"
+            - option "MANAGES"
+            - option "NEAR"
+            - option "OCCURRED_AT"
+            - option "OPERATES_AT"
+            - option "ORIGINATES_FROM"
+            - option "PAYS"
+            - option "REGISTERED_AT"
+            - option "RESIDES_AT"
+            - option "SHIPS_THROUGH"
+            - option "STORES_WITH"
+            - option "SUPERVISES"
+            - option "USES_SITE"
+            - option "WORKS_AT"
+        - generic [ref=f5e84]:
+          - checkbox "COMMUNITY COLORS" [ref=f5e85]
+          - text: COMMUNITY COLORS
+      - generic [ref=f5e86]:
+        - generic [ref=f5e92]:
+          - text: NETWORK
+          - strong [ref=f5e93]: FIELD
+        - generic [ref=f5e94]:
+          - generic [ref=f5e95]: person
+          - generic [ref=f5e97]: organization
+          - generic [ref=f5e99]: location
+          - generic [ref=f5e101]: event
+          - generic [ref=f5e103]: transaction
+          - generic [ref=f5e105]: case
+      - generic [ref=f5e107]:
+        - generic [ref=f5e108]:
+          - generic [ref=f5e109]: DISCOVERY ENGINE
+          - heading [level=2] [ref=f5e110]:
+            - text: From
+            - emphasis [ref=f5e111]: here to there.
+          - generic [ref=f5e112]:
+            - generic [ref=f5e113]:
+              - text: FROM
+              - combobox "FROM" [ref=f5e114]:
+                - option "Arjun Malhotra" [selected]
+                - option "Vikram Shah"
+                - option "Neha Kapoor"
+                - option "Sameer Qureshi"
+                - option "Leela D'Souza"
+                - option "Harbor Imports Pvt Ltd"
+                - option "Western Shell Trading LLP"
+                - option "Gateway Customs Brokers"
+                - option "JNPT Port"
+                - option "Andheri East warehouse"
+                - option "Bandra residence"
+                - option "Container discharge 19 Mar 2025"
+                - option "SWIFT payment HARBOR-7741"
+                - option "CASE-HARBOR-2025"
+                - option "Kavita Sen"
+                - option "Rohan Gupta"
+                - option "Amit Bansal"
+                - option "Meera Iyer"
+                - option "Dev Prakash"
+                - option "Inland Freight Co"
+                - option "NCR Dispatch Hub"
+                - option "Yamuna Warehousing"
+                - option "Okhla ICD"
+                - option "Ghaziabad yard"
+                - option "Connaught Place office"
+                - option "Night convoy 02 Apr 2025"
+                - option "Settlement NCR-2209"
+                - option "CASE-INLAND-2025"
+                - option "Priya Nair"
+                - option "Horizon Trade Services"
+                - option "Bhopal transit godown"
+                - option "Coordination call 28 Mar 2025"
+                - option "Consulting invoice HZN-118"
+                - option "CASE-BRIDGE-2025"
+            - generic [ref=f5e115]: →
+            - generic [ref=f5e116]:
+              - text: TO
+              - combobox "TO" [ref=f5e117]:
+                - option "Arjun Malhotra"
+                - option "Vikram Shah"
+                - option "Neha Kapoor"
+                - option "Sameer Qureshi"
+                - option "Leela D'Souza"
+                - option "Harbor Imports Pvt Ltd"
+                - option "Western Shell Trading LLP"
+                - option "Gateway Customs Brokers"
+                - option "JNPT Port"
+                - option "Andheri East warehouse"
+                - option "Bandra residence"
+                - option "Container discharge 19 Mar 2025"
+                - option "SWIFT payment HARBOR-7741"
+                - option "CASE-HARBOR-2025"
+                - option "Kavita Sen" [selected]
+                - option "Rohan Gupta"
+                - option "Amit Bansal"
+                - option "Meera Iyer"
+                - option "Dev Prakash"
+                - option "Inland Freight Co"
+                - option "NCR Dispatch Hub"
+                - option "Yamuna Warehousing"
+                - option "Okhla ICD"
+                - option "Ghaziabad yard"
+                - option "Connaught Place office"
+                - option "Night convoy 02 Apr 2025"
+                - option "Settlement NCR-2209"
+                - option "CASE-INLAND-2025"
+                - option "Priya Nair"
+                - option "Horizon Trade Services"
+                - option "Bhopal transit godown"
+                - option "Coordination call 28 Mar 2025"
+                - option "Consulting invoice HZN-118"
+                - option "CASE-BRIDGE-2025"
+            - button "FIND PATH" [ref=f5e118] [cursor=pointer]
+        - generic [ref=f5e119]:
+          - generic [ref=f5e120]: ENTITY INTELLIGENCE
+          - heading "Arjun Malhotra" [level=2] [ref=f5e135]
+          - generic [ref=f5e136]: person
+          - paragraph [ref=f5e137]: Associated entity in the current graph.
+          - generic [ref=f5e138]:
+            - generic [ref=f5e139]:
+              - text: DEGREE
+              - generic [ref=f5e140]: "0.1515"
+            - generic [ref=f5e141]:
+              - text: BETWEENNESS
+              - generic [ref=f5e142]: "0.0846"
+            - generic [ref=f5e143]:
+              - text: COMMUNITY
+              - generic [ref=f5e144]: detected-2
+          - generic [ref=f5e145]:
+            - link "OPEN DOSSIER" [ref=f5e146] [cursor=pointer]:
+              - /url: /entities/ent-arjun
+            - button "TRACE CONNECTIONS" [ref=f5e147] [cursor=pointer]
+            - link "ASK COPILOT" [ref=f5e148] [cursor=pointer]:
+              - /url: /copilot?q=Show%20the%20strongest%20connections%20around%20Arjun%20Malhotra

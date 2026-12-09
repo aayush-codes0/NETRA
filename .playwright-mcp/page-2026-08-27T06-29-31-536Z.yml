@@ -1,0 +1,272 @@
+- generic [ref=e35]:
+  - complementary [ref=e36]:
+    - generic [ref=e37]:
+      - generic [ref=e38]: "N"
+      - text: NETRA
+      - generic [ref=e39]: Network & Entity Tracking
+    - generic [ref=e40]: Workspace
+    - link "Dashboard" [active] [ref=e41] [cursor=pointer]:
+      - /url: /dashboard
+    - link "Cases" [ref=e47] [cursor=pointer]:
+      - /url: /cases
+    - link "Entities" [ref=e52] [cursor=pointer]:
+      - /url: /entities
+    - link "Graph Explorer" [ref=e56] [cursor=pointer]:
+      - /url: /graph
+    - link "Evidence" [ref=e64] [cursor=pointer]:
+      - /url: /evidence
+    - generic [ref=e68]: Intelligence
+    - link "Investigation Copilot" [ref=e69] [cursor=pointer]:
+      - /url: /copilot
+    - link "Audit Logs" [ref=e73] [cursor=pointer]:
+      - /url: /audit
+    - link "Settings" [ref=e78] [cursor=pointer]:
+      - /url: /settings
+    - generic [ref=e82]: ⚠ Synthetic investigation data
+    - button "Sign out" [ref=e84] [cursor=pointer]
+  - generic [ref=e88]:
+    - generic [ref=e89]:
+      - generic [ref=e90]: Dashboard
+      - generic [ref=e93]: Investigator workspace · SIH 2026
+    - generic [ref=e489]:
+      - generic [ref=e490]:
+        - generic [ref=e491]:
+          - generic [ref=e492]: "CASE-BRIDGE: SYNDICATE SUPPLY & LOGISTICS"
+          - generic [ref=e493]: SYNTHETIC INVESTIGATION DATA
+        - generic [ref=e494]:
+          - generic [ref=e495]: "Find Connection:"
+          - combobox [ref=e496]:
+            - option "Arjun Malhotra (person)" [selected]
+            - option "Vikram Shah (person)"
+            - option "Neha Kapoor (person)"
+            - option "Sameer Qureshi (person)"
+            - option "Leela D'Souza (person)"
+            - option "Harbor Imports Pvt Ltd (organization)"
+            - option "Western Shell Trading LLP (organization)"
+            - option "Gateway Customs Brokers (organization)"
+            - option "JNPT Port (location)"
+            - option "Andheri East warehouse (location)"
+            - option "Bandra residence (location)"
+            - option "Container discharge 19 Mar 2025 (event)"
+            - option "SWIFT payment HARBOR-7741 (transaction)"
+            - option "CASE-HARBOR-2025 (case)"
+            - option "Kavita Sen (person)"
+            - option "Rohan Gupta (person)"
+            - option "Amit Bansal (person)"
+            - option "Meera Iyer (person)"
+            - option "Dev Prakash (person)"
+            - option "Inland Freight Co (organization)"
+            - option "NCR Dispatch Hub (organization)"
+            - option "Yamuna Warehousing (organization)"
+            - option "Okhla ICD (location)"
+            - option "Ghaziabad yard (location)"
+            - option "Connaught Place office (location)"
+            - option "Night convoy 02 Apr 2025 (event)"
+            - option "Settlement NCR-2209 (transaction)"
+            - option "CASE-INLAND-2025 (case)"
+            - option "Priya Nair (person)"
+            - option "Horizon Trade Services (organization)"
+            - option "Bhopal transit godown (location)"
+            - option "Coordination call 28 Mar 2025 (event)"
+            - option "Consulting invoice HZN-118 (transaction)"
+            - option "CASE-BRIDGE-2025 (case)"
+          - generic [ref=e497]: →
+          - combobox [ref=e498]:
+            - option "Arjun Malhotra (person)"
+            - option "Vikram Shah (person)"
+            - option "Neha Kapoor (person)"
+            - option "Sameer Qureshi (person)"
+            - option "Leela D'Souza (person)"
+            - option "Harbor Imports Pvt Ltd (organization)"
+            - option "Western Shell Trading LLP (organization)"
+            - option "Gateway Customs Brokers (organization)"
+            - option "JNPT Port (location)"
+            - option "Andheri East warehouse (location)"
+            - option "Bandra residence (location)"
+            - option "Container discharge 19 Mar 2025 (event)"
+            - option "SWIFT payment HARBOR-7741 (transaction)"
+            - option "CASE-HARBOR-2025 (case)"
+            - option "Kavita Sen (person)" [selected]
+            - option "Rohan Gupta (person)"
+            - option "Amit Bansal (person)"
+            - option "Meera Iyer (person)"
+            - option "Dev Prakash (person)"
+            - option "Inland Freight Co (organization)"
+            - option "NCR Dispatch Hub (organization)"
+            - option "Yamuna Warehousing (organization)"
+            - option "Okhla ICD (location)"
+            - option "Ghaziabad yard (location)"
+            - option "Connaught Place office (location)"
+            - option "Night convoy 02 Apr 2025 (event)"
+            - option "Settlement NCR-2209 (transaction)"
+            - option "CASE-INLAND-2025 (case)"
+            - option "Priya Nair (person)"
+            - option "Horizon Trade Services (organization)"
+            - option "Bhopal transit godown (location)"
+            - option "Coordination call 28 Mar 2025 (event)"
+            - option "Consulting invoice HZN-118 (transaction)"
+            - option "CASE-BRIDGE-2025 (case)"
+          - button "FIND PATH" [ref=e499] [cursor=pointer]
+        - button "Reset View" [ref=e501] [cursor=pointer]
+      - generic [ref=e502]:
+        - generic [ref=e503]:
+          - generic [ref=e504]:
+            - textbox "Locate entity…" [ref=e505]
+            - button "Locate" [ref=e506] [cursor=pointer]
+            - combobox [ref=e507]:
+              - option "All entity types" [selected]
+              - option "person"
+              - option "organization"
+              - option "location"
+              - option "event"
+              - option "transaction"
+              - option "case"
+            - generic [ref=e508] [cursor=pointer]:
+              - checkbox "Community Color" [ref=e509]
+              - text: Community Color
+          - generic [ref=e515]:
+            - generic [ref=e516]: "Entities:"
+            - generic [ref=e517]: person
+            - generic [ref=e519]: organization
+            - generic [ref=e521]: location
+            - generic [ref=e523]: event
+            - generic [ref=e525]: transaction
+            - generic [ref=e527]: case
+            - generic [ref=e529]: "● Gold: Shortest Path"
+        - generic [ref=e530]:
+          - generic [ref=e531]:
+            - heading "Active Investigation Scope" [level=2] [ref=e532]
+            - generic [ref=e533]: "Case 001: Synthetic Harbor Syndicate"
+            - paragraph [ref=e534]: Investigating cross-cluster financial and logistical coordination between harbor import entities and inland distribution hubs.
+            - generic [ref=e535]:
+              - generic [ref=e536]:
+                - generic [ref=e537]: Entities
+                - generic [ref=e538]: "34"
+              - generic [ref=e539]:
+                - generic [ref=e540]: Relationships
+                - generic [ref=e541]: "48"
+          - generic [ref=e542]:
+            - heading "Identified Coordination Bridges" [level=2] [ref=e543]
+            - paragraph [ref=e544]: "Entities with highest shortest-path betweenness bridging otherwise disconnected network clusters:"
+            - generic [ref=e545]:
+              - generic [ref=e546] [cursor=pointer]:
+                - generic [ref=e547]:
+                  - generic [ref=e548]: Harbor Imports Pvt Ltd
+                  - generic [ref=e549]: organization
+                - generic [ref=e550]: B=0.5002
+              - generic [ref=e551] [cursor=pointer]:
+                - generic [ref=e552]:
+                  - generic [ref=e553]: Inland Freight Co
+                  - generic [ref=e554]: organization
+                - generic [ref=e555]: B=0.4482
+              - generic [ref=e556] [cursor=pointer]:
+                - generic [ref=e557]:
+                  - generic [ref=e558]: Horizon Trade Services
+                  - generic [ref=e559]: organization
+                - generic [ref=e560]: B=0.3176
+              - generic [ref=e561] [cursor=pointer]:
+                - generic [ref=e562]:
+                  - generic [ref=e563]: Western Shell Trading LLP
+                  - generic [ref=e564]: organization
+                - generic [ref=e565]: B=0.1629
+          - generic [ref=e566]:
+            - heading "Guided Investigation Queries" [level=2] [ref=e567]
+            - generic [ref=e568]:
+              - button "⚡ Trace Arjun Malhotra → Kavita Sen" [ref=e569] [cursor=pointer]
+              - button "⚡ Trace Harbor Imports → Inland Logistics" [ref=e570] [cursor=pointer]
+      - generic [ref=e571]:
+        - generic [ref=e572]:
+          - generic [ref=e573]:
+            - generic [ref=e574]: Supporting Evidence Ledger
+            - generic [ref=e575]: 11 bound records
+          - link "View Full Evidence Ledger →" [ref=e576] [cursor=pointer]:
+            - /url: /evidence
+        - generic [ref=e577]:
+          - generic [ref=e578]:
+            - generic [ref=e579]:
+              - generic [ref=e580]: Engagement letter — Priya Nair
+              - generic [ref=e581]: SYN-ENG-PRIYA · 2024-11-20
+            - generic [ref=e582]:
+              - generic [ref=e583]: ✓ SHA-256 VERIFIED
+              - link "Inspect" [ref=e584] [cursor=pointer]:
+                - /url: /evidence/ev-priya-advise
+          - generic [ref=e585]:
+            - generic [ref=e586]:
+              - generic [ref=e587]: Service contract Harbor–Western Shell
+              - generic [ref=e588]: SYN-CTR-014 · 2025-01-20
+            - generic [ref=e589]:
+              - generic [ref=e590]: ✓ SHA-256 VERIFIED
+              - link "Inspect" [ref=e591] [cursor=pointer]:
+                - /url: /evidence/ev-harbor-contract
+          - generic [ref=e592]:
+            - generic [ref=e593]:
+              - generic [ref=e594]: KYC extract — Arjun Malhotra
+              - generic [ref=e595]: SYN-KYC-001 · 2025-03-02
+            - generic [ref=e596]:
+              - generic [ref=e597]: ✓ SHA-256 VERIFIED
+              - link "Inspect" [ref=e598] [cursor=pointer]:
+                - /url: /evidence/ev-harbor-kyc
+          - generic [ref=e599]:
+            - generic [ref=e600]:
+              - generic [ref=e601]: HR note — Kavita Sen
+              - generic [ref=e602]: SYN-HR-088 · 2025-03-12
+            - generic [ref=e603]:
+              - generic [ref=e604]: ✓ SHA-256 VERIFIED
+              - link "Inspect" [ref=e605] [cursor=pointer]:
+                - /url: /evidence/ev-inland-hr
+          - generic [ref=e606]:
+            - generic [ref=e607]:
+              - generic [ref=e608]: Terminal bill of lading excerpt
+              - generic [ref=e609]: SYN-BL-19MAR · 2025-03-19
+            - generic [ref=e610]:
+              - generic [ref=e611]: ✓ SHA-256 VERIFIED
+              - link "Inspect" [ref=e612] [cursor=pointer]:
+                - /url: /evidence/ev-jnpt-bill
+          - generic [ref=e613]:
+            - generic [ref=e614]:
+              - generic [ref=e615]: Horizon job sheet — Harbor
+              - generic [ref=e616]: SYN-HZN-HARBOR · 2025-03-28
+            - generic [ref=e617]:
+              - generic [ref=e618]: ✓ SHA-256 VERIFIED
+              - link "Inspect" [ref=e619] [cursor=pointer]:
+                - /url: /evidence/ev-horizon-harbor
+          - generic [ref=e620]:
+            - generic [ref=e621]:
+              - generic [ref=e622]: Horizon job sheet — Inland
+              - generic [ref=e623]: SYN-HZN-INLAND · 2025-03-28
+            - generic [ref=e624]:
+              - generic [ref=e625]: ✓ SHA-256 VERIFIED
+              - link "Inspect" [ref=e626] [cursor=pointer]:
+                - /url: /evidence/ev-horizon-inland
+          - generic [ref=e627]:
+            - generic [ref=e628]:
+              - generic [ref=e629]: Call notes 28 Mar 2025
+              - generic [ref=e630]: SYN-CALL-0328 · 2025-03-28
+            - generic [ref=e631]:
+              - generic [ref=e632]: ✓ SHA-256 VERIFIED
+              - link "Inspect" [ref=e633] [cursor=pointer]:
+                - /url: /evidence/ev-call-notes
+          - generic [ref=e634]:
+            - generic [ref=e635]:
+              - generic [ref=e636]: Consulting invoice HZN-118
+              - generic [ref=e637]: SYN-INV-HZN118 · 2025-03-30
+            - generic [ref=e638]:
+              - generic [ref=e639]: ✓ SHA-256 VERIFIED
+              - link "Inspect" [ref=e640] [cursor=pointer]:
+                - /url: /evidence/ev-invoice
+          - generic [ref=e641]:
+            - generic [ref=e642]:
+              - generic [ref=e643]: Dispatch log 02 Apr 2025
+              - generic [ref=e644]: SYN-DSP-0402 · 2025-04-02
+            - generic [ref=e645]:
+              - generic [ref=e646]: ✓ SHA-256 VERIFIED
+              - link "Inspect" [ref=e647] [cursor=pointer]:
+                - /url: /evidence/ev-convoy-log
+          - generic [ref=e648]:
+            - generic [ref=e649]:
+              - generic [ref=e650]: Integrity drill record (synthetic)
+              - generic [ref=e651]: SYN-DRILL-001 · 2025-04-05
+            - generic [ref=e652]:
+              - generic [ref=e653]: ⚠ INTEGRITY DRILL
+              - link "Inspect" [ref=e654] [cursor=pointer]:
+                - /url: /evidence/ev-integrity-drill

@@ -1,0 +1,31 @@
+- generic [ref=f4e3]:
+  - complementary [ref=f4e4]:
+    - generic [ref=f4e5]:
+      - generic [ref=f4e6]: "N"
+      - text: NETRA
+      - generic [ref=f4e7]: Network & Entity Tracking
+    - generic [ref=f4e8]: Workspace
+    - link "01 Dashboard" [ref=f4e9] [cursor=pointer]:
+      - /url: /dashboard
+    - link "02 Cases" [ref=f4e15] [cursor=pointer]:
+      - /url: /cases
+    - link "03 Entities" [ref=f4e20] [cursor=pointer]:
+      - /url: /entities
+    - link "04 Graph Explorer" [ref=f4e24] [cursor=pointer]:
+      - /url: /graph
+    - link "05 Evidence" [ref=f4e32] [cursor=pointer]:
+      - /url: /evidence
+    - generic [ref=f4e36]: Intelligence
+    - link "06 Investigation Copilot" [ref=f4e37] [cursor=pointer]:
+      - /url: /copilot
+    - link "07 Audit Logs" [ref=f4e41] [cursor=pointer]:
+      - /url: /audit
+    - link "08 Settings" [ref=f4e46] [cursor=pointer]:
+      - /url: /settings
+    - generic [ref=f4e50]: ⚠ Synthetic investigation data
+    - button "Sign out" [ref=f4e52] [cursor=pointer]
+  - generic [ref=f4e56]:
+    - generic [ref=f4e57]:
+      - button "Open navigation" [ref=f4e58] [cursor=pointer]
+      - generic [ref=f4e62]: Dashboard
+    - generic [ref=f4e65]: Loading network intelligence...

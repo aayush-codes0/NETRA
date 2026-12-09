@@ -1,0 +1,31 @@
+- generic [ref=f10e3]:
+  - complementary [ref=f10e4]:
+    - generic [ref=f10e5]:
+      - generic [ref=f10e6]: "N"
+      - text: NETRA
+      - generic [ref=f10e7]: Network & Entity Tracking
+    - generic [ref=f10e8]: Workspace
+    - link "01 Dashboard" [ref=f10e9] [cursor=pointer]:
+      - /url: /dashboard
+    - link "02 Cases" [ref=f10e15] [cursor=pointer]:
+      - /url: /cases
+    - link "03 Entities" [ref=f10e20] [cursor=pointer]:
+      - /url: /entities
+    - link "04 Graph Explorer" [ref=f10e24] [cursor=pointer]:
+      - /url: /graph
+    - link "05 Evidence" [ref=f10e32] [cursor=pointer]:
+      - /url: /evidence
+    - generic [ref=f10e36]: Intelligence
+    - link "06 Investigation Copilot" [ref=f10e37] [cursor=pointer]:
+      - /url: /copilot
+    - link "07 Audit Logs" [ref=f10e41] [cursor=pointer]:
+      - /url: /audit
+    - link "08 Settings" [ref=f10e46] [cursor=pointer]:
+      - /url: /settings
+    - generic [ref=f10e50]: ⚠ Synthetic investigation data
+    - button "Sign out" [ref=f10e52] [cursor=pointer]
+  - generic [ref=f10e56]:
+    - generic [ref=f10e57]:
+      - generic [ref=f10e58]: Audit Logs
+      - generic [ref=f10e61]: Investigator workspace · SIH 2026
+    - generic [ref=f10e62]: Loading audit trail…

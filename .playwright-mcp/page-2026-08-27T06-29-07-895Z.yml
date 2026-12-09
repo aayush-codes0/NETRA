@@ -1,0 +1,134 @@
+- generic [ref=e35]:
+  - complementary [ref=e36]:
+    - generic [ref=e37]:
+      - generic [ref=e38]: "N"
+      - text: NETRA
+      - generic [ref=e39]: Network & Entity Tracking
+    - generic [ref=e40]: Workspace
+    - link "Dashboard" [ref=e41] [cursor=pointer]:
+      - /url: /dashboard
+    - link "Cases" [ref=e47] [cursor=pointer]:
+      - /url: /cases
+    - link "Entities" [ref=e52] [cursor=pointer]:
+      - /url: /entities
+    - link "Graph Explorer" [ref=e56] [cursor=pointer]:
+      - /url: /graph
+    - link "Evidence" [ref=e64] [cursor=pointer]:
+      - /url: /evidence
+    - generic [ref=e68]: Intelligence
+    - link "Investigation Copilot" [ref=e69] [cursor=pointer]:
+      - /url: /copilot
+    - link "Audit Logs" [ref=e73] [cursor=pointer]:
+      - /url: /audit
+    - link "Settings" [ref=e78] [cursor=pointer]:
+      - /url: /settings
+    - generic [ref=e82]: ⚠ Synthetic investigation data
+    - button "Sign out" [ref=e84] [cursor=pointer]
+  - generic [ref=e88]:
+    - generic [ref=e89]:
+      - generic [ref=e90]: Entities
+      - generic [ref=e93]: Investigator workspace · SIH 2026
+    - generic [ref=e315]:
+      - paragraph [ref=e316]:
+        - link "← Entities" [ref=e317] [cursor=pointer]:
+          - /url: /entities
+      - generic [ref=e318]:
+        - generic [ref=e319]:
+          - heading "Arjun Malhotra" [level=1] [ref=e322]
+          - paragraph [ref=e323]: Trade principal associated with Harbor Imports.
+        - generic [ref=e324]:
+          - generic [ref=e325]: person
+          - generic [ref=e326]: harbor
+          - generic [ref=e327]: Bandra, Mumbai
+          - link "Open in graph" [ref=e328] [cursor=pointer]:
+            - /url: /graph?focus=ent-arjun
+          - link "Ask copilot" [ref=e336] [cursor=pointer]:
+            - /url: /copilot?q=Show%20the%20strongest%20connections%20around%20Arjun%20Malhotra
+      - generic [ref=e337]:
+        - generic [ref=e338]:
+          - generic [ref=e339]: Degree centrality
+          - generic [ref=e340]: "0.1515"
+          - paragraph [ref=e343]: Count of direct network connections. Higher means more immediate associates.
+        - generic [ref=e344]:
+          - generic [ref=e345]: Betweenness
+          - generic [ref=e346]: "0.0846"
+          - paragraph [ref=e349]: How often this entity sits on shortest paths between others. Useful for spotting bridges.
+        - generic [ref=e350]:
+          - generic [ref=e351]: PageRank
+          - generic [ref=e352]: "0.04748"
+          - paragraph [ref=e355]: Relative influence if association is treated as a vote of connectedness. Not a criminality score.
+        - generic [ref=e356]:
+          - generic [ref=e357]: Direct associates
+          - generic [ref=e358]: "5"
+          - generic [ref=e359]: detected-2
+      - generic [ref=e360]:
+        - generic [ref=e361]:
+          - heading "Relationships (5)" [level=2] [ref=e362]
+          - generic [ref=e363]:
+            - generic [ref=e364]:
+              - generic [ref=e365]: WORKS_AT
+              - generic [ref=e366]: 2023-06-01
+            - generic [ref=e367]: Arjun Malhotra is listed as trade principal.
+            - link "→ Harbor Imports Pvt Ltd" [ref=e368] [cursor=pointer]:
+              - /url: /entities/ent-harbor-imports
+          - generic [ref=e369]:
+            - generic [ref=e370]:
+              - generic [ref=e371]: RESIDES_AT
+              - generic [ref=e372]: 2019-04-01
+            - generic [ref=e373]: Address on KYC extract (synthetic).
+            - link "→ Bandra residence" [ref=e374] [cursor=pointer]:
+              - /url: /entities/ent-bandra
+          - generic [ref=e375]:
+            - generic [ref=e376]:
+              - generic [ref=e377]: INVOLVES
+              - generic [ref=e378]: 2025-03-19
+            - generic [ref=e379]: Named on discharge paperwork.
+            - link "← Container discharge 19 Mar 2025" [ref=e380] [cursor=pointer]:
+              - /url: /entities/ent-evt-discharge
+          - generic [ref=e381]:
+            - generic [ref=e382]:
+              - generic [ref=e383]: ASSOCIATED_WITH
+              - generic [ref=e384]: 2025-03-01
+            - generic [ref=e385]: Subject of harbor review.
+            - link "← CASE-HARBOR-2025" [ref=e386] [cursor=pointer]:
+              - /url: /entities/ent-case-harbor
+          - generic [ref=e387]:
+            - generic [ref=e388]:
+              - generic [ref=e389]: ATTENDED_BY
+              - generic [ref=e390]: 2025-03-28
+            - generic [ref=e391]: Arjun Malhotra attended for Harbor Imports.
+            - link "← Coordination call 28 Mar 2025" [ref=e392] [cursor=pointer]:
+              - /url: /entities/ent-evt-call
+        - generic [ref=e393]:
+          - generic [ref=e394]:
+            - heading "Associated entities (5)" [level=2] [ref=e395]
+            - generic [ref=e397]:
+              - link "Bandra residence" [ref=e399] [cursor=pointer]:
+                - /url: /entities/ent-bandra
+              - generic [ref=e400]: location
+            - generic [ref=e402]:
+              - link "CASE-HARBOR-2025" [ref=e404] [cursor=pointer]:
+                - /url: /entities/ent-case-harbor
+              - generic [ref=e405]: case
+            - generic [ref=e407]:
+              - link "Coordination call 28 Mar 2025" [ref=e409] [cursor=pointer]:
+                - /url: /entities/ent-evt-call
+              - generic [ref=e410]: event
+            - generic [ref=e412]:
+              - link "Container discharge 19 Mar 2025" [ref=e414] [cursor=pointer]:
+                - /url: /entities/ent-evt-discharge
+              - generic [ref=e415]: event
+            - generic [ref=e417]:
+              - link "Harbor Imports Pvt Ltd" [ref=e419] [cursor=pointer]:
+                - /url: /entities/ent-harbor-imports
+              - generic [ref=e420]: organization
+          - generic [ref=e421]:
+            - heading "Evidence records (2)" [level=2] [ref=e422]
+            - generic [ref=e423]:
+              - link "KYC extract — Arjun Malhotra" [ref=e424] [cursor=pointer]:
+                - /url: /evidence/ev-harbor-kyc
+              - generic [ref=e425]: SYN-KYC-001
+            - generic [ref=e426]:
+              - link "Call notes 28 Mar 2025" [ref=e427] [cursor=pointer]:
+                - /url: /evidence/ev-call-notes
+              - generic [ref=e428]: SYN-CALL-0328

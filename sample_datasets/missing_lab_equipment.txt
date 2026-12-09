@@ -1,0 +1,13 @@
+SYNTHETIC ACADEMIC INCIDENT REPORT — CASE-LAB-2026
+Document ID: REC-2026-041
+Date: 2026-03-10
+
+Prepared by: Dr. Meenakshi Verma (Principal Investigator, Block C Robotics Lab)
+Reviewed by: Prof. Rajesh Kulkarni (Department Head, Physics Wing)
+
+Incident Summary:
+During the quarterly equipment audit on 2026-03-10, Lab Technician Suresh Nair identified a discrepancy in the Block C Robotics Lab asset register. Digital Oscilloscope EQP-4012 and Thermal Camera EQP-4019 were missing from Bench 4. Both units were originally supplied by Apex Scientific Instruments Pvt Ltd under Purchase Order PO-2025-118 and routed through Campus Central Stores at Warehouse Bay 4.
+
+Separately, Spectrum Analyzer ASSET-109 was sent to Horizon Calibration Labs in Pune on 2026-01-28, but no return delivery receipt has been logged.
+
+Note: All names, organizations, locations, and identifiers in this document are 100% synthetic fictional records for classroom demonstration.

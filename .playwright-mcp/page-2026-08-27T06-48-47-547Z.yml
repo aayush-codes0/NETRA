@@ -1,0 +1,70 @@
+- generic [ref=f6e3]:
+  - complementary [ref=f6e4]:
+    - generic [ref=f6e5]:
+      - generic [ref=f6e6]: "N"
+      - text: NETRA
+      - generic [ref=f6e7]: Network & Entity Tracking
+    - generic [ref=f6e8]: Workspace
+    - link "01 Dashboard" [ref=f6e9] [cursor=pointer]:
+      - /url: /dashboard
+    - link "02 Cases" [ref=f6e15] [cursor=pointer]:
+      - /url: /cases
+    - link "03 Entities" [ref=f6e20] [cursor=pointer]:
+      - /url: /entities
+    - link "04 Graph Explorer" [ref=f6e24] [cursor=pointer]:
+      - /url: /graph
+    - link "05 Evidence" [ref=f6e32] [cursor=pointer]:
+      - /url: /evidence
+    - generic [ref=f6e36]: Intelligence
+    - link "06 Investigation Copilot" [ref=f6e37] [cursor=pointer]:
+      - /url: /copilot
+    - link "07 Audit Logs" [ref=f6e41] [cursor=pointer]:
+      - /url: /audit
+    - link "08 Settings" [ref=f6e46] [cursor=pointer]:
+      - /url: /settings
+    - generic [ref=f6e50]: ⚠ Synthetic investigation data
+    - button "Sign out" [ref=f6e52] [cursor=pointer]
+  - generic [ref=f6e56]:
+    - generic [ref=f6e57]:
+      - generic [ref=f6e58]: Cases
+      - generic [ref=f6e61]: Investigator workspace · SIH 2026
+    - generic [ref=f6e63]:
+      - generic [ref=f6e64]:
+        - generic [ref=f6e65]:
+          - heading "Investigation Cases" [level=1] [ref=f6e66]
+          - paragraph [ref=f6e67]: Synthetic review case files organizing entity clusters, timeline events, and verified evidence.
+        - generic [ref=f6e68]: SYNTHETIC INVESTIGATION DATA
+      - generic [ref=f6e69]:
+        - generic [ref=f6e70]:
+          - generic [ref=f6e71]:
+            - generic [ref=f6e72]: CASE-HARBOR-2025
+            - generic [ref=f6e73]: open
+          - link "Harbor trade association review" [ref=f6e74] [cursor=pointer]:
+            - /url: /cases/1
+          - paragraph [ref=f6e75]: Synthetic file covering Mumbai port-linked trade entities and associated records.
+          - generic [ref=f6e76]:
+            - generic [ref=f6e77]: "Opened: 2025-03-01"
+            - link "View Details →" [ref=f6e78] [cursor=pointer]:
+              - /url: /cases/1
+        - generic [ref=f6e79]:
+          - generic [ref=f6e80]:
+            - generic [ref=f6e81]: CASE-INLAND-2025
+            - generic [ref=f6e82]: open
+          - link "Inland logistics association review" [ref=f6e83] [cursor=pointer]:
+            - /url: /cases/2
+          - paragraph [ref=f6e84]: Synthetic file covering Delhi NCR logistics entities and associated records.
+          - generic [ref=f6e85]:
+            - generic [ref=f6e86]: "Opened: 2025-03-12"
+            - link "View Details →" [ref=f6e87] [cursor=pointer]:
+              - /url: /cases/2
+        - generic [ref=f6e88]:
+          - generic [ref=f6e89]:
+            - generic [ref=f6e90]: CASE-BRIDGE-2025
+            - generic [ref=f6e91]: open
+          - link "Cross-cluster coordination review" [ref=f6e92] [cursor=pointer]:
+            - /url: /cases/3
+          - paragraph [ref=f6e93]: Synthetic file opened after graph analysis indicated a low-degree coordination path.
+          - generic [ref=f6e94]:
+            - generic [ref=f6e95]: "Opened: 2025-04-04"
+            - link "View Details →" [ref=f6e96] [cursor=pointer]:
+              - /url: /cases/3

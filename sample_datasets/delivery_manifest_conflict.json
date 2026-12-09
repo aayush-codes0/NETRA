@@ -1,0 +1,26 @@
+{
+  "dataset_label": "SYNTHETIC ACADEMIC DATASET",
+  "manifest_id": "DEL-2044",
+  "date": "2026-03-04",
+  "organization": "Eastern Campus Logistics",
+  "destination": "Warehouse Bay 2",
+  "received_by": "Karanveer Singh",
+  "audited_by": "Ananya Deshmukh",
+  "supplier": "Vertex Microelectronics Pvt Ltd",
+  "items": [
+    {
+      "asset_id": "EQP-5501",
+      "equipment": "Laser Interferometer",
+      "recorded_qty": 2,
+      "delivered_qty": 1,
+      "discrepancy": "Shortage of 1 unit on delivery manifest"
+    },
+    {
+      "asset_id": "EQP-5502",
+      "equipment": "LiDAR Sensor",
+      "recorded_qty": 4,
+      "delivered_qty": 4,
+      "discrepancy": "None"
+    }
+  ]
+}

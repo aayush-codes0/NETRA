@@ -1,0 +1,31 @@
+- generic [ref=f11e3]:
+  - complementary [ref=f11e4]:
+    - generic [ref=f11e5]:
+      - generic [ref=f11e6]: "N"
+      - text: NETRA
+      - generic [ref=f11e7]: Network & Entity Tracking
+    - generic [ref=f11e8]: Workspace
+    - link "01 Dashboard" [ref=f11e9] [cursor=pointer]:
+      - /url: /dashboard
+    - link "02 Cases" [ref=f11e15] [cursor=pointer]:
+      - /url: /cases
+    - link "03 Entities" [ref=f11e20] [cursor=pointer]:
+      - /url: /entities
+    - link "04 Graph Explorer" [ref=f11e24] [cursor=pointer]:
+      - /url: /graph
+    - link "05 Evidence" [ref=f11e32] [cursor=pointer]:
+      - /url: /evidence
+    - generic [ref=f11e36]: Intelligence
+    - link "06 Investigation Copilot" [ref=f11e37] [cursor=pointer]:
+      - /url: /copilot
+    - link "07 Audit Logs" [ref=f11e41] [cursor=pointer]:
+      - /url: /audit
+    - link "08 Settings" [ref=f11e46] [cursor=pointer]:
+      - /url: /settings
+    - generic [ref=f11e50]: ⚠ Synthetic investigation data
+    - button "Sign out" [ref=f11e52] [cursor=pointer]
+  - generic [ref=f11e56]:
+    - generic [ref=f11e57]:
+      - generic [ref=f11e58]: Settings
+      - generic [ref=f11e61]: Investigator workspace · SIH 2026
+    - generic [ref=f11e62]: Loading system parameters…

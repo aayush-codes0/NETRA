@@ -1,0 +1,26 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]: SIH 2026 — Ministry of Home Affairs
+    - heading "NETRA" [level=1] [ref=e8]
+    - paragraph [ref=e9]: Network & Entity Tracking for Risk Analysis
+    - generic [ref=e10]:
+      - generic [ref=e11]: Relationship graph built from investigation records
+      - generic [ref=e13]: "NetworkX analytics: betweenness, PageRank, community detection"
+      - generic [ref=e15]: SHA-256 evidence integrity verification
+      - generic [ref=e17]: Grounded AI copilot — facts first, never invented
+      - generic [ref=e19]: Full audit trail of investigator actions
+    - generic [ref=e21]: All data in this environment is SYNTHETIC INVESTIGATION DATA. NETRA is a decision-support tool, not an accusation engine.
+  - generic [ref=e23]:
+    - generic [ref=e24]:
+      - generic [ref=e25]: "N"
+      - text: NETRA
+      - generic [ref=e26]: Investigator workspace
+    - generic [ref=e27]:
+      - generic [ref=e28]: Username
+      - textbox "Username" [active] [ref=e29]: investigator
+      - generic [ref=e30]: Password
+      - textbox "Password" [ref=e31]: investigator123
+      - button "Sign in to workspace" [ref=e32] [cursor=pointer]
+    - generic [ref=e33]:
+      - generic [ref=e34]: Demo credentials
+      - text: investigator / investigator123supervisor / supervisor123admin / admin123

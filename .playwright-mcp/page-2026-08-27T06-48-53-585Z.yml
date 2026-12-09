@@ -1,0 +1,44 @@
+- generic [ref=f7e3]:
+  - complementary [ref=f7e4]:
+    - generic [ref=f7e5]:
+      - generic [ref=f7e6]: "N"
+      - text: NETRA
+      - generic [ref=f7e7]: Network & Entity Tracking
+    - generic [ref=f7e8]: Workspace
+    - link "01 Dashboard" [ref=f7e9] [cursor=pointer]:
+      - /url: /dashboard
+    - link "02 Cases" [ref=f7e15] [cursor=pointer]:
+      - /url: /cases
+    - link "03 Entities" [ref=f7e20] [cursor=pointer]:
+      - /url: /entities
+    - link "04 Graph Explorer" [ref=f7e24] [cursor=pointer]:
+      - /url: /graph
+    - link "05 Evidence" [ref=f7e32] [cursor=pointer]:
+      - /url: /evidence
+    - generic [ref=f7e36]: Intelligence
+    - link "06 Investigation Copilot" [ref=f7e37] [cursor=pointer]:
+      - /url: /copilot
+    - link "07 Audit Logs" [ref=f7e41] [cursor=pointer]:
+      - /url: /audit
+    - link "08 Settings" [ref=f7e46] [cursor=pointer]:
+      - /url: /settings
+    - generic [ref=f7e50]: ⚠ Synthetic investigation data
+    - button "Sign out" [ref=f7e52] [cursor=pointer]
+  - generic [ref=f7e56]:
+    - generic [ref=f7e57]:
+      - generic [ref=f7e58]: Entities
+      - generic [ref=f7e61]: Investigator workspace · SIH 2026
+    - generic [ref=f7e63]:
+      - generic [ref=f7e65]:
+        - heading "Entities" [level=1] [ref=f7e66]
+        - paragraph [ref=f7e67]: People, organizations, locations, events, transactions in the investigation graph.
+      - generic [ref=f7e68]:
+        - button "All" [ref=f7e69] [cursor=pointer]
+        - button "person" [ref=f7e70] [cursor=pointer]
+        - button "organization" [ref=f7e72] [cursor=pointer]
+        - button "location" [ref=f7e74] [cursor=pointer]
+        - button "event" [ref=f7e76] [cursor=pointer]
+        - button "transaction" [ref=f7e78] [cursor=pointer]
+        - button "case" [ref=f7e80] [cursor=pointer]
+      - textbox "Search by name…" [ref=f7e83]
+      - generic [ref=f7e84]: Loading entities…
